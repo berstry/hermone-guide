@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdf2f8;
+    padding: 30px;
+}
+
+hi {
+    color: #b3280;
+}
+
+label {
+    font-weight: bold;
+}
+
+button {
+    background-color: #b83280;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+button:hover {
+    background-color: #9c296d;
+}
+
+#output {
+    margin-top: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    white-space: pre-line;
+}
+
+.disclaimer {
+    font-size: 0.85em;
+    color: #555;
+    margin-top: 15px;
+}
